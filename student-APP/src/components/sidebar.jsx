@@ -12,11 +12,11 @@ import {
 } from "lucide-react";
 
 function Sidebar(){
-    const menuItem = [
+    const menuItems = [
         { name: "Dashboard", path: "/", icon: LayoutDashboard },
         { name: "Student", path: "/students", icon: Users },
-        { name: "Attendance", path: "/attendance", icone: CalendarCheck },
-        { name: "Courses", path: "/courses", icon: BookOpne },
+        { name: "Attendance", path: "/attendance", icon: CalendarCheck },
+        { name: "Courses", path: "/courses", icon: BookOpen },
         { name: "Results", path: "/results", icon: Award },
         { name: "Settings", path: "/settings", icon: Settings}
 
@@ -37,7 +37,7 @@ function Sidebar(){
             <nav>
                 {menuItems.map(
                     (item) => {
-                        const Icon =item.icon;
+                        const Icon = item.icon;
 
 
                         return (
@@ -47,7 +47,7 @@ function Sidebar(){
                             className={({isActive}) =>
                             isActive ? "menu-link active" : "menu-link"}
                             >
-                                <icon size={19} />
+                                <Icon size={19} />
                                 <span>{item.name}</span>
 
 
